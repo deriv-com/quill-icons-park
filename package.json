@@ -42,6 +42,7 @@
     "vite": "^8.1.6"
   },
   "overrides": {
+    "cross-spawn": "7.1.1",
     "nanoid": "3.3.18"
   }
 }
