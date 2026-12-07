@@ -13,7 +13,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@deriv/quill-icons": "2.14.10",
+    "@deriv/quill-icons": "2.14.12",
     "@tailwindcss/postcss": "^4.2.2",
     "@tanstack/react-query": "^5.96.2",
     "classnames": "^2.3.2",
@@ -42,7 +42,7 @@
     "vite": "^8.1.6"
   },
   "overrides": {
-    "cross-spawn": "7.1.1",
+    "cross-spawn": "7.1.2",
     "nanoid": "3.3.18"
   }
 }
